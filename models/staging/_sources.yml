@@ -7,3 +7,9 @@ sources:
     tables:
     - name: suppliers
       description: ผู้จำหน่ายสินค้า
+    - name: customer
+      description: ลูกค้า
+    - name: employees
+      description: พนักงาน
+    - name: shippers
+      description: พนักงานขนส่ง
