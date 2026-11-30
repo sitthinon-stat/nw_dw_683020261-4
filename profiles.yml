@@ -4,5 +4,5 @@ northwind_dw:
   outputs:
     dev:
       type: duckdb
-      path: northwind_dw.duckdb
+      path: northwind_db.duckdb
       threads: 1 # อยากให้รันสคริปทีละเท่าไหร่ จำนวนกี่ครั้ง

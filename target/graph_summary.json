@@ -1,0 +1,1 @@
+{"_invocation_id": "36e89208-baca-4875-8d8d-92565745c125", "linked": {"0": {"name": "source.northwind_dw.raw.suppliers", "type": "source", "succ": [1]}, "1": {"name": "model.northwind_dw.stg_suppliers", "type": "model"}}}
