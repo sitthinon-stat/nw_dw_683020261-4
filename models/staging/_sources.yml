@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    description: ข้อมูล Nortwind ที่โหลดจาก CSV
+    schema: raw
+    tables:
+    - name: suppliers
+      description: ผู้จำหน่ายสินค้า

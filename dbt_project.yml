@@ -13,10 +13,10 @@ target-path: "target"
 clean-targets: ["target", "dbt_packages"]
 
 models:
-  northwind_dw:
+  northwind_dw: #ชื่อโปรเจค ตรงกับ`name:` ด้านบน
     staging:
-      +schema: staging          # ชั้นพักข้อมูล: เปลี่ยนชื่อคอลัมน์ แปลงชนิดข้อมูล
-      +materialized: view
+      +schema: staging          # ชั้นพักข้อมูล: เปลี่ยนชื่อคอลัมน์ แปลงชนิดข้อมูล นำชื่อไปต่อท้าย สามารถเปลี่ยนชื่อได้
+      +materialized: view #ไม่เก็บข้อมูลซ้ำ
     warehouse:
       +schema: warehouse        # ชั้นคลังข้อมูล: Star Schema
       +materialized: table
