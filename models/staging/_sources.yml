@@ -11,5 +11,15 @@ sources:
       description: ลูกค้า
     - name: employees
       description: พนักงาน
+    - name: products
+      description: สินค้า
     - name: shippers
       description: พนักงานขนส่ง
+    - name: orders
+      description: คำสั่งซื้อ
+    - name: order_details
+      description: รายละเอียดคำสั่งซื้อ
+    - name: legacy_orders
+      description: คำสั่งซื้อเดิม
+    - name: legacy_order_details
+      description: รายละเอียดคำสั่งซื้อเดิม
