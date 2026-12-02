@@ -4,7 +4,8 @@
 python -m venv .venv #create python env . with the name : .venv
 source .venv/bin/activate 
 pip install -r requirement.txt
-python script/____.__ 
+python script/data_extract.py
+dbt run
 ```
 # **Command  Lines**
 - create python env . with the name : .venv
