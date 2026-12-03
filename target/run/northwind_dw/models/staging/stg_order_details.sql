@@ -7,7 +7,7 @@
     product_id,
     quantity,
     unit_price,
-    cast(discount as decimal(5,2)) as discount,
+    cast(discount as decimal(10,4)) as discount,
     status_id,
     cast(date_allocated as date) as date_allocated,
     purchase_order_id,
