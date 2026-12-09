@@ -33,7 +33,7 @@ select
         order_details.quantity
         * order_details.unit_price
         * (1 - order_details.discount)
-        as decimal(18, 4)
+        as double
     ) as net_amount,
     order_details.status_id,
     order_details.date_allocated,
